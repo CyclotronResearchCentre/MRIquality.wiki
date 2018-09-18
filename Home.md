@@ -9,9 +9,6 @@ The MRI quality toolbox is a collection of tools for quality assurance and quali
 This wiki is a collection of documentation and information about using the MRI quality toolbox. It is 
 an on-going project that will be updated regularly. *Please do not print these pages. This online Wiki is meant to be browsed online!!* 
 
-
-
-
 ## Content
 
 **[GET STARTED](GetStarted)**    
@@ -20,8 +17,8 @@ Dependencies and instructions to install the toolbox.
 **[EPI TOOLS > Quality assurance](EpiQA)**     
 Based on the FBIRN protocol.
      
-**[EPI TOOLS > Quality control > Sequential check](EpiSeqCheck)**     
+**[EPI TOOLS > Quality control > Sequential check](EpiQCSeqCheck)**     
 To review time fMRI series and DWI series of images.
 
-**[EPI TOOLS > Quality control > Spike check (and correct)](EpiSeqCheck)**     
+**[EPI TOOLS > Quality control > Spike check (and correct)](EpiQCSpike)**     
 Spike and outlier detection, optional (basic) spike correction.
