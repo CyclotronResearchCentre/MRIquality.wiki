@@ -16,7 +16,7 @@ You'll need Matlab to run the MRI quality toolbox. Matlab versions from release 
 
 ### SPM
 
-The MRI quality toolbox relies on SPM functionalities and has been developed based on [SPM12 (version 12.3 - r6906)](http://www.fil.ion.ucl.ac.uk/spm/software/spm12/). It is recommended to have the latest release of SPM at hand [(see new version 12.4 - r7219)](http://www.fil.ion.ucl.ac.uk/spm/software/spm12/), and make sure you added the SPM root directory to your Matlab Path.
+The MRI quality toolbox relies on SPM functionalities and has been developed based on [SPM12 (version 12.3 - r6906)](http://www.fil.ion.ucl.ac.uk/spm/software/spm12/). It is recommended to have the latest release of SPM at hand [(see new version)](http://www.fil.ion.ucl.ac.uk/spm/software/spm12/), and make sure you added the SPM root directory to your Matlab Path. In particular, Philips data won't be properly rescaled before SPM version 12.5 - r7487 (see Chenevert et al. 2014).
 
 ### hMRI toolbox & metadata functionalities
 
