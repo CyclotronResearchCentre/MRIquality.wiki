@@ -30,6 +30,8 @@ The data are acquired preferably on an agar gel phantom. Phantoms filled with li
 
 ### Bibliography
 
+*Please always cite the following reference when using the MRI quality toolbox !*
+
 - Friedman L and Glover G (2006) Report on a Multicenter fMRI Quality Assurance
 Protocol, *JMRI* 23:827–839.
  
