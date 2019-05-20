@@ -9,7 +9,7 @@ Temporal stability is assessed from EPI data acquired on phantom. SNR and tempor
 
 ## Acquisition procedure
 
-The QA can be repeated for several hardware configuration (various coils, scanners, additional equipment, ...) and various EPI protocols, according to your ozn need. A standard QA run flows as follows:
+The QA can be repeated for several hardware configurations (various coils, scanners, additional equipment, ...) and various EPI protocols, according to your own needs. A standard QA run flows as follows:
 
 - 10 minutes acquisiton of EPI images
 - 5 additional volumes acquires without RF pulses (noise measurement).
