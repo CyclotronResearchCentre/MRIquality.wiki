@@ -1,6 +1,6 @@
 # EPI TOOLS > Quality assurance
 
-Tools for EPI quality assurance, including SNR and stability estimates, based on the FBIRN protocol.
+Tools for EPI quality assurance, including SNR and stability estimates, based on the FBIRN protocol.     
 
 ## Acquisition procedure
 
@@ -13,6 +13,7 @@ Tools for EPI quality assurance, including SNR and stability estimates, based on
 
 - Nikolaus Weiskopf, MPI, Leipzig
 - Chloe Hutton, WTCN UCL, London
+- Oliver Josephs, WTCN UCL, London
 - Evelyne Balteau, CRC, Liège
 
 ### Bibliography
