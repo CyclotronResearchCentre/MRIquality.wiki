@@ -20,7 +20,7 @@ The MRI quality toolbox relies on SPM functionalities and has been developed bas
 
 ### hMRI toolbox & metadata functionalities
 
-The MRI quality toolbox relies on the metadata functionalities as implemented for the [hMRI toolbox](http://hmri.info). You must have the hMRI toolbox installed to run the MRI quality toolbox. [Installation instructions](https://github.molgen.mpg.de/hMRI-group/Toolbox/wiki/GetStarted) are provided on the [hMRI toolbox wiki pages](https://github.molgen.mpg.de/hMRI-group/Toolbox/wiki).
+The MRI quality toolbox relies on the metadata functionalities as implemented for the [hMRI toolbox](http://hmri.info). You must have the hMRI toolbox installed to run the MRI quality toolbox. [Installation instructions](https://github.com/hMRI-group/hMRI-toolbox/wiki/GetStarted) are provided on the [hMRI toolbox wiki pages](https://github.com/hMRI-group/hMRI-toolbox/wiki).
 
 ## Install the toolbox
 
