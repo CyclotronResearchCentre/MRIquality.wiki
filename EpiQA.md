@@ -14,11 +14,32 @@ The QA can be repeated for several hardware configurations (various coils, scann
 - 10 minutes acquisiton of EPI images
 - 5 additional volumes acquires without RF pulses (noise measurement).
 
-The data are acquired preferably on an agar gel phantom. Phantoms filled with liquid are not recommended, since the fluid movements will spoil the stability purpose of the test.
+The data are acquired preferably on an agar gel phantom. Phantoms filled with liquid are not recommended, since the fluid movements will spoil the stability purpose of the test. If no agar gel phantom available, place the water phantom in place 30 minutes before starting the acquisition, to let the liquid stabilize. 
 
 ## Processing the data
 
+### Manual procedure
+
+In SPM Batch GUI: 
+- `SPM > Tools > MRI Quality > Configure`: provide configuration file to define working, results and archiving directories (not mandatory)
+- `SPM > Tools > MRI Quality > EPI Tools > Quality assurance`: provide EPI time series, noise images, etc...
+
+Then `Run`!
+
+### Automated procedure
+
+- Define a config file for processing automatically your data (again: working, results and archiving directories, plus additional source directory)
+- Run `mriq_run_auto_qa(<my_autoqa_config_file.mat>)`
+
+You may make this running automatically e.g. every week, if data are acquired on a weekly basis
+
 ## Results and interpretation
+
+Refer to Friedman and Glover (see below) and to references cited in `epi\qa\qa_snr_mb.m`.
+
+## Evolution over time and QA report
+
+Results saved over time can be compiled as a time course using `SPM > Tools > MRI Quality > EPI Tools > Quality report` and selecting manually the results to be compiled. Results can be filtered according to scanner and/or coil. Customization can be necessary and will require editing the `epi\qa\mriq_run_epi_qareport.m` script.
 
 ## References
 ### Contributors
