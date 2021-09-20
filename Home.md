@@ -14,6 +14,9 @@ an on-going project that will be updated regularly. *Please do not print these p
 **[GET STARTED](GetStarted)**    
 Dependencies and instructions to install the toolbox. 
 
+**[CONFIGURE](Configure)**     
+To configure input, output, results, working and archiving directories.
+
 **[EPI TOOLS > Quality assurance](EpiQA)**     
 Tools for EPI quality assurance, including SNR and stability estimates, based on the FBIRN protocol.
 
