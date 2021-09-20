@@ -20,6 +20,8 @@ The data are acquired preferably on an agar gel phantom. Phantoms filled with li
 
 ### Manual procedure
 
+![BatchEpiQA](uploads/723c751679273f9f01f9d84dfb934666/BatchEpiQA.png)
+
 In SPM Batch GUI: 
 - `SPM > Tools > MRI Quality > Configure`: provide configuration file to define working, results and archiving directories (not mandatory)
 - `SPM > Tools > MRI Quality > EPI Tools > Quality assurance`: provide EPI time series, noise images, etc...
@@ -55,5 +57,3 @@ Results saved over time can be compiled as a time course using `SPM > Tools > MR
 
 - Friedman L and Glover G (2006) Report on a Multicenter fMRI Quality Assurance
 Protocol, *JMRI* 23:827–839.
- 
-
