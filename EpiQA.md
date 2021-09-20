@@ -41,6 +41,8 @@ Refer to Friedman and Glover (see below) and to references cited in `epi\qa\qa_s
 
 ## Evolution over time and QA report
 
+![BatchEpiQAReport](uploads/574855741836d7b9b6db260478e5dff2/BatchEpiQAReport.png)
+
 Results saved over time can be compiled as a time course using `SPM > Tools > MRI Quality > EPI Tools > Quality report` and selecting manually the results to be compiled. Results can be filtered according to scanner and/or coil. Customization can be necessary and will require editing the `epi\qa\mriq_run_epi_qareport.m` script.
 
 ## References
