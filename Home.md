@@ -26,3 +26,5 @@ Sequential display of EPI series to detect spikes, artefacts and head movements.
 **[EPI TOOLS > Quality control > Spike check (and correct)](EpiQCSpike)**     
 Spike and outlier detection, optional (basic) spike correction.
 Automated procedure for spike and outlier detection, optional (basic) spike correction to reduce the spurious variance introduced by spikes in an fMRI time series.
+
+![MRIquality_BatchTree](uploads/437904e1af7117cebe87179e05a059d8/MRIquality_BatchTree.png)
